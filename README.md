@@ -9,7 +9,7 @@ This is a demo with sample data. It has no login, so anyone using the computer c
 Download the app for your computer from the **Releases** page of this repository:
 
 - **Windows:** `Pharmacy-Inventory.exe`. Double-click it. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
-- **Mac:** `Pharmacy-Inventory-Mac.zip`. Double-click the zip, then right-click (or Control-click) **Inventory.py** and choose **Open with **, then **Choose python launcher** again. If your Mac refuses, go to **System Settings > Privacy & Security** and click **Open Anyway**. This is only needed the first time.
+- **Mac:** `Pharmacy-Inventory-Mac.zip`. Double-click the zip, then right-click (or Control-click) **Main.py** and choose **Open with **, then **Choose python launcher** again. If your Mac refuses, go to **System Settings > Privacy & Security** and click **Open Anyway**. This is only needed the first time.
 
 The warnings appear because the app is not signed with a paid developer certificate yet. Your data is stored on your own computer, in the `PharmacyInventory` folder of your user data (`%APPDATA%` on Windows, `~/Library/Application Support` on Mac).
 
